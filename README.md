@@ -1,4 +1,4 @@
-# Roudra Sarkar — personal website
+# Roudra (Whiz) Sarkar — personal website
 
 Live at **https://roudrasarkar.github.io**
 

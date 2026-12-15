@@ -78,7 +78,7 @@ h1, h2, h3, p { margin: 0; }
 .portrait { flex: 0 0 300px; }
 .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 28px; border: 1px solid var(--line); }
 .eyebrow { font-size: 15px; font-weight: 500; color: var(--muted); }
-.hero h1 { font-size: clamp(48px, 9vw, 96px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.hero h1 { font-size: clamp(40px, 7vw, 96px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
 .intro { max-width: 680px; font-size: 19px; line-height: 1.65; color: var(--muted); }
 
 /* ---------- Buttons and links ---------- */
@@ -127,7 +127,7 @@ h1, h2, h3, p { margin: 0; }
 .posts-empty { font-size: 16px; color: var(--muted); }
 
 /* CV */
-.cv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+.cv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px; }
 .cv-col { display: flex; flex-direction: column; gap: 20px; }
 .label { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .entry { display: flex; flex-direction: column; gap: 4px; }
