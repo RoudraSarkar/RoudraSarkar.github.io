@@ -32,6 +32,9 @@ jobs:
       - name: Fetch latest Substack articles
         run: python scripts/fetch_substack.py
 
+      - name: Stamp this version so browsers fetch fresh styles and scripts
+        run: sed -i "s/__VERSION__/${GITHUB_SHA::7}-${GITHUB_RUN_NUMBER}/g" site/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
