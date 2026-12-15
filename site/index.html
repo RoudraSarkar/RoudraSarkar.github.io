@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roudra Sarkar</title>
+  <meta name="description" content="[One-line description of you — shown in Google results and link previews.]">
+
+  <!-- Link preview card (LinkedIn, WhatsApp, iMessage, X, Slack, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roudrasarkar.github.io/">
+  <meta property="og:title" content="Roudra Sarkar">
+  <meta property="og:description" content="[One-line description of you — shown in Google results and link previews.]">
+  <meta property="og:image" content="https://roudrasarkar.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roudra Sarkar — personal website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://roudrasarkar.github.io/">
+
+  <meta name="theme-color" content="#161618">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Set the theme before the page paints, so there is no flash. Default: dark. -->
+  <script>
+    (function () {
+      var t = 'dark';
+      try { t = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <a class="brand" href="#top">Roudra Sarkar</a>
+      <div class="nav-links">
+        <a href="#projects" data-section="projects">Projects</a>
+        <a href="#writing" data-section="writing">Writing</a>
+        <a href="#cv" data-section="cv">CV</a>
+        <a href="#contact" data-section="contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="knob" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- ========== INTRO ========== -->
+    <section id="top" class="hero">
+      <p class="eyebrow">[Your role] · [City]</p>
+      <h1>Roudra Sarkar</h1>
+      <p class="intro">[Your introduction goes here: a paragraph of roughly 80–120 words. Say who you are, what you studied, what kind of work you do and what you are interested in. End with what you are looking for next, such as roles or collaborations.]</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">See my work</a>
+        <a class="btn btn-secondary" href="#cv">View CV</a>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <!-- To add a project: copy one <article class="card"> block and edit it. -->
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card card-featured">
+          <span class="badge">Coming soon</span>
+          <h3>GTA VI Analytics</h3>
+          <p>[A short summary of the project in two or three lines: what it looks at, what data it uses and what visitors will be able to explore once it launches.]</p>
+        </article>
+      </div>
+      <div class="more">More projects on the way.</div>
+    </section>
+
+    <!-- ========== WRITING (filled in automatically from Substack) ========== -->
+    <section id="writing" class="section reveal">
+      <div class="section-head">
+        <h2>Writing</h2>
+        <a class="text-link substack-link" href="https://substack.com" target="_blank" rel="noopener">Read on Substack →</a>
+      </div>
+      <ul class="posts" id="posts" aria-live="polite"></ul>
+      <p class="posts-empty" id="posts-empty" hidden>New articles are on the way. In the meantime, <a class="text-link substack-link" href="https://substack.com" target="_blank" rel="noopener">visit my Substack</a>.</p>
+    </section>
+
+    <!-- ========== CV ========== -->
+    <section id="cv" class="section reveal">
+      <div class="section-head">
+        <h2>CV</h2>
+        <a class="btn btn-secondary btn-small" href="assets/cv.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-download">Download CV (PDF)</a>
+      </div>
+      <div class="cv-grid">
+        <div class="cv-col">
+          <h3 class="label">Experience</h3>
+          <div class="entry"><span class="entry-title">[Role] — [Company]</span><span class="entry-meta">[Start] – [End]</span></div>
+          <div class="entry"><span class="entry-title">[Role] — [Company]</span><span class="entry-meta">[Start] – [End]</span></div>
+        </div>
+        <div class="cv-col">
+          <h3 class="label">Education</h3>
+          <div class="entry"><span class="entry-title">[Degree] — [University]</span><span class="entry-meta">[Start] – [End]</span></div>
+          <div class="entry"><span class="entry-title">[Degree] — [University]</span><span class="entry-meta">[Start] – [End]</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GET IN TOUCH ========== -->
+    <section id="contact" class="section contact reveal">
+      <h2>Get in touch</h2>
+      <p>[A line inviting recruiters and collaborators to reach out.]</p>
+      <div class="actions">
+        <!-- Put your email address in data-email. Clicking copies it; no mail app opens. -->
+        <button class="btn btn-primary" type="button" id="copy-email" data-email="[your email]">Email me</button>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> Roudra Sarkar</span>
+      <span>[City]</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js" defer></script>
+  <!-- Private, cookie-free visitor counter: https://whiz.goatcounter.com -->
+  <script data-goatcounter="https://whiz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
